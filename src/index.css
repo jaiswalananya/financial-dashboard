@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background-color: transparent;
+  color: inherit;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+html.dark {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.insights-copy-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.insights-copy-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 22px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 28px rgba(7, 16, 42, 0.1);
+}
+
+.insights-copy-hero {
+  min-height: 134px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 22px 24px;
+}
+
+.insights-hero-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(2rem, 3.25vw, 3rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.insights-hero-subtitle {
+  margin: 12px 0 0;
+  max-width: 920px;
+  color: #64748b;
+  font-size: 1.075rem;
+  line-height: 1.45;
+}
+
+.insights-copy-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.insights-small-card {
+  min-height: 286px;
+  padding: 20px;
+}
+
+.insight-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.insight-label {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.insight-icon-chip {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.insight-icon-chip-red {
+  background: rgba(248, 113, 113, 0.2);
+}
+
+.insight-icon-chip-blue {
+  background: rgba(96, 165, 250, 0.2);
+}
+
+.insight-icon-chip-green {
+  background: rgba(52, 211, 153, 0.2);
+}
+
+.insight-value {
+  margin: 6px 0 0;
+  color: #0f172a;
+  font-size: 38px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.insight-description {
+  margin: 12px 0 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.52;
+}
+
+.category-bottom-row {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.category-donut-wrap {
+  width: 96px;
+  min-width: 96px;
+  height: 96px;
+}
+
+.category-meta {
+  min-width: 0;
+}
+
+.category-name {
+  margin: 0;
+  color: #0f172a;
+  font-size: 31px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.category-note {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.spend-momentum-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.spend-left {
+  width: 55%;
+}
+
+.spend-chart-wrap {
+  width: 45%;
+  margin-top: auto;
+  padding-bottom: 10px;
+}
+
+.runway-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.runway-left {
+  width: 60%;
+}
+
+.runway-bar-wrap {
+  width: 40%;
+  margin-top: auto;
+  padding-bottom: 6px;
+}
+
+.insights-trend-card {
+  min-height: 400px;
+  padding: 20px 20px 18px;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 33% 40% 27%;
+  align-items: start;
+}
+
+.trend-title {
+  margin: 8px 0 0;
+  color: #0f172a;
+  font-size: clamp(2rem, 2.2vw, 2.65rem);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.trend-description {
+  margin: 14px 0 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.trend-chart-wrap {
+  align-self: end;
+  height: 275px;
+}
+
+.trend-right-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trend-item {
+  border-radius: 14px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  background: #f8fafc;
+  padding: 11px 12px 12px;
+}
+
+.trend-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.trend-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.trend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.trend-item-name {
+  color: #0f172a;
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.trend-item-amount {
+  color: #334155;
+  font-size: 31px;
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.trend-track {
+  margin-top: 10px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.24);
+  overflow: hidden;
+}
+
+.trend-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+html.dark .insights-copy-card {
+  background: rgba(11, 18, 32, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 28px rgba(7, 16, 42, 0.28);
+}
+
+html.dark .insights-hero-title,
+html.dark .insight-value,
+html.dark .category-name,
+html.dark .trend-title,
+html.dark .trend-item-name {
+  color: #ffffff;
+}
+
+html.dark .insights-hero-subtitle,
+html.dark .insight-label,
+html.dark .insight-description,
+html.dark .category-note,
+html.dark .trend-description {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+html.dark .insight-icon-chip {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+html.dark .trend-item {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.86);
+}
+
+html.dark .trend-item-amount {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+html.dark .trend-track {
+  background: rgba(255, 255, 255, 0.11);
+}
+
+@media (max-width: 1024px) {
+  .insights-copy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spend-momentum-card,
+  .runway-card {
+    gap: 18px;
+  }
+
+  .insights-trend-card {
+    grid-template-columns: 1fr;
+  }
+
+  .trend-chart-wrap {
+    height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .insights-copy-hero {
+    min-height: 160px;
+  }
+
+  .insights-hero-title {
+    font-size: 2rem;
+  }
+
+  .insights-copy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spend-momentum-card,
+  .runway-card {
+    flex-direction: column;
+  }
+
+  .spend-left,
+  .spend-chart-wrap,
+  .runway-left,
+  .runway-bar-wrap {
+    width: 100%;
+  }
+
+  .trend-item-name {
+    font-size: 16px;
+  }
+
+  .trend-item-amount {
+    font-size: 24px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.22);
+}
+
